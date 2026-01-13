@@ -1,5 +1,7 @@
+```
 app
-┣ 📂 core
-┣ 📂 data
-┣ 📂 domain
-┣ 📂 presentation
+ ┣ 📂 core
+ ┣ 📂 data
+ ┣ 📂 domain
+ ┣ 📂 presentation
+```

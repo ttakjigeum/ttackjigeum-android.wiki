@@ -36,4 +36,4 @@
 ### 설치 및 실행 (Installation)
 1. **Repository Clone**
    ```bash
-   git clone [https://github.com/your-repo/ttakjigeum.git](https://github.com/your-repo/ttakjigeum.git)
+   git clone [https://github.com/ttakjigeum/ttakjigeum.git](https://github.com/ttakjigeum/ttakjigeum.git)

@@ -49,8 +49,8 @@
 
 ```mermaid
 graph LR
-    Remote[("🔥 Firestore\n(Shared Data)")]
-    Local[("💾 Room DB\n(User Config)")]
+    Remote[("🔥 Firestore(Shared Data)")]
+    Local[("💾 Room DB(User Config)")]
     Repo[Repository]
     UI[App UI]
 

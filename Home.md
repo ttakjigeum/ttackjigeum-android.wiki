@@ -16,7 +16,7 @@
 ### 🏗️ 기술 상세 (Tech & Architecture)
 * **[[Architecture]]**: Clean Architecture 구조, 데이터 흐름, MVVM 패턴 적용 방식.
 * **[[Teck Stack]]**: 사용된 언어(Kotlin), 라이브러리(Koin, Jetpack Compose 등) 목록.
-* **[[DB]]**: Room(Local) 및 Firestore(Remote) 데이터베이스 스키마와 구조.
+* **[[Database Structure]]**: Room(Local) 및 Firestore(Remote) 데이터베이스 스키마와 구조.
 
 ### 📜 팀 규칙 (Conventions)
 * **[[그라운드 룰]]**: 팀원 간의 소통 방식, 회의 시간, 협업 규칙.
